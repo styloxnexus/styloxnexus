@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 💫 Stylox Nexus:
 🔭 I’m currently working on<br>Building modern business websites, digital platforms, and scalable online systems for brands and startups under Stylox Business.<br><br>👯 I’m looking to collaborate on<br>Web development projects, startup ideas, digital products, SaaS platforms, and innovative tech-based business solutions.<br><br>🤝 I’m looking for help with<br>Brand scaling, advanced UI/UX systems, automation tools, and growth-focused digital infrastructure.<br><br>🌱 I’m currently learning<br>Advanced web technologies, AI integration, automation systems, business scaling strategies, and cloud-based platforms.<br><br>💬 Ask me about<br>Website development, digital branding, online business growth, UI/UX design, automation, and startup building.<br><br>⚡ Fun fact<br>Stylox Business was built with a vision to create digital systems — not just websites.
 
 
